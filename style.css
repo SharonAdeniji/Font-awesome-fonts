@@ -1,0 +1,14 @@
+* {
+    font-family: 'Quicksand', sans-serif;
+}
+
+#side-nav {
+    height: 100vh;
+}
+
+@media (max-width: 900px) {
+    #side-nav {
+        display: none;
+    }
+}
+
